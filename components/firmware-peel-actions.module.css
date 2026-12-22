@@ -1,0 +1,7 @@
+/* Until the film is off HeroUI would make an aria-disabled button inert and faded; the film itself is the guard,
+   and a press should still reach it to shake the film's tab. Two classes outweigh HeroUI's rule. */
+.action.action[aria-disabled="true"] {
+  opacity: 1;
+  pointer-events: auto;
+  cursor: pointer;
+}
